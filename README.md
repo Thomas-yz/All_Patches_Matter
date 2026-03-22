@@ -273,9 +273,10 @@ If you find PPL helpful in your research, please cite:
 
 ```bibtex
 @article{yang2025all,
-  title={All patches matter, more patches better: Enhance ai-generated image detection via panoptic patch learning},
-  author={Yang, Zheng and Chen, Ruoxin and Yan, Zhiyuan and Zhang, Ke-Yue and Fu, Xinghe and Wu, Shuang and Shu, Xiujun and Yao, Taiping and Ding, Shouhong, Zequn Qin and Li, Xi},
-  journal={arXiv preprint arXiv:2504.01396},
+  title={All Patches Matter, More Patches Better: Enhance AI-Generated Image Detection via Panoptic Patch Learning},
+  author={Yang, Zheng and Chen, Ruoxin and Yan, Zhiyuan and Zhang, Ke-Yue and Fu, Xinghe and Wu, Shuang and Shu, Xiujun and Yao, Taiping and Yan, Junchi and Ding, Shouhong and others},
+  journal={arXiv e-prints},
+  pages={arXiv--2504},
   year={2025}
 }
 ```
